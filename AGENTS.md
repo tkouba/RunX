@@ -9,6 +9,29 @@
 ### Null and length checks
 - Prefer explicit checks: `value != null && value.Length > 0` over pattern matching `value is { Length: > 0 }`
 
+## Git Workflow for Issue Resolution
+
+When working on an issue, a dedicated Git branch must be created before any implementation work begins.
+
+### Requirements
+
+1. Create a separate branch for each issue. Prefix branch fix or feature depending on issue label `bug` or `enhancement`.
+2. Use a clear and descriptive branch name, preferably including the issue identifier.
+3. Commit all changes to the dedicated branch.
+4. Do not commit issue-related changes directly to the main, master, or release branches.
+5. After the work is completed and validated, open a Pull Request (PR) targeting the appropriate base branch.
+6. The issue is considered complete only after the Pull Request has been created and all required checks or reviews have been addressed.
+
+### Example
+
+```text
+Issue: #123 Login timeout handling
+Label: Bug
+
+Branch:
+fix/123-login-timeout
+```
+
 ## Philosophy
 
 The runner must:
